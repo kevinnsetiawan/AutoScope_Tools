@@ -59,15 +59,15 @@ Python 3.x
 Koneksi Internet
 
 1. Clone Repository
-Bash
 
+Bash
 git clone [https://github.com/kevinnsetiawan/AutoScope_Tools.git](https://github.com/kevinnsetiawan/AutoScope_Tools.git)
 cd AutoScope_Tools
+
 2. Install Dependencies
 Disarankan menggunakan Virtual Environment:
 
 Bash
-
 # Buat venv (Windows)
 python -m venv venv
 .\venv\Scripts\activate
@@ -76,8 +76,8 @@ python -m venv venv
 pip install -r requirements.txt
 3. Jalankan Program
 Bash
-
 python main.py
+
 4. Navigasi Menu
 [1] Start New Scan: Masukkan target domain (contoh: scanme.nmap.org).
 
@@ -97,4 +97,4 @@ Fitur yang direncanakan untuk versi selanjutnya:
 ⚠️ Disclaimer
 Alat ini dibuat HANYA untuk tujuan edukasi, riset, dan pengujian keamanan pada sistem milik sendiri atau yang telah memberikan izin resmi (Ethical Hacking). Pengembang tidak bertanggung jawab atas penyalahgunaan alat ini untuk tindakan ilegal atau perusakan sistem orang lain.
 
-<p align="center"> Dibuat dengan ❤️ dan ☕ oleh <b>Kevin Setiawan</b> </p>
+
